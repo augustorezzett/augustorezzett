@@ -1,16 +1,28 @@
-## Hi there 👋
+# AUGUSTO REZZETT
 
-<!--
-**augustorezzett/augustorezzett** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | Lawyer
 
-Here are some ideas to get you started:
+I'm a programming student and lawyer interested in software development and the connection between technology and law.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I use this profile to document my learning process, develop practical projects and explore different areas of information technology.
+
+## About
+
+* Currently studying Programming at UTN (3 courses left).
+* Law degree from Universidad Nacional del Litoral.
+* Interested in full stack development.
+* Building freelance and practical projects.
+
+## Technologies and Tools
+
+* Java and Spring Boot
+* C#
+* React
+* SQL, PostgreSQL and Supabase
+* Git and GitHub
+
+## Current Interests
+
+Full stack development, cybersecurity and legal technology.
+
+Learning through practice and continuous improvement.
